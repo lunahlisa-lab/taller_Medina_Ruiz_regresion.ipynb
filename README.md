@@ -1,5 +1,6 @@
 # taller_Medina_Ruiz_regresion.ipynb
 Entrega de Taller - De Kaggle a dos modelos de regresión
+
 **Integrantes:**
 * Maria Catalina Medina Ruiz
 
